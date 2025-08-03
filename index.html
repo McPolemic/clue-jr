@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="Clue Jr." />
+
+    <link rel="icon" href="https://glitch.com/favicon.ico" />
+
+    <title>Clue Jr Game Board</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <table>
+      <tr>
+        <td>Col. Mustard</td>
+        <td>Miss Scarlett</td>
+        <td>Mr. Green</td>
+        <td>Mrs. Peacock</td>
+        <td>Dr. Orchid</td>
+        <td>Prof. Plum</td>
+      </tr>
+      <tr>
+        <td>T. Rex</td>
+        <td>Race Car</td>
+        <td>Teddy Bear</td>
+        <td>Mr. Potato Head</td>
+        <td>Xylophone</td>
+        <td>Ball</td>
+      </tr>
+      <tr>
+        <td>Pool Table</td>
+        <td>Desk</td>
+        <td>Chair</td>
+        <td>Piano</td>
+        <td>Plant</td>
+        <td>Dining Table</td>
+      </tr>
+      <tr>
+        <td>11:00</td>
+        <td>12:00</td>
+        <td>1:00</td>
+        <td>2:00</td>
+        <td>3:00</td>
+        <td>4:00</td>
+        <td>5:00</td>
+      </tr>
+    </table>
+    <script>
+      const tdElements = document.querySelectorAll("td");
+
+      tdElements.forEach((td) => {
+        td.addEventListener("click", function () {
+          this.classList.toggle("cross");
+        });
+      });
+    </script>
+  </body>
+</html>
